@@ -1,10 +1,7 @@
 # Pipeline
 
-A vibe-coded, pure-Python automation server, in the style of Jenkins, using
+A pure-Python automation server, in the style of Jenkins, using
 only Python's standard library, a local Docker server and Git.
-
-This is not meant to be used in anger. It's a working demonstration that's
-intented to facilitate discussions about using AI to write code.
 
 ## Getting started
 
